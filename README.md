@@ -32,8 +32,6 @@ module basic_gates (
     assign y_or  = a | b;   // OR gate
     assign y_not = ~a;      // NOT gate (inverter)
 
-endmodule
-
 
 
 ## TestBench Program
@@ -67,13 +65,6 @@ endmodule
     end
 
 endmodule
-
-
-
-
-
-
-
     
 ## Truth Table
  
